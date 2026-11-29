@@ -89,13 +89,13 @@ td.status { min-width:170px; max-width:230px; }
 .stk .pn.t10 { border-color:transparent; background:linear-gradient(var(--card, var(--bg)), var(--card, var(--bg))) padding-box,
   linear-gradient(90deg,#7b2ff7,#c13cf0,#f7b500) border-box; }
 .stk .pn.t9, .stk .pn.t8 { border-color:#e0457b; } .stk .pn.t7 { border-color:#f08c2e; } .stk .pn.t6 { border-color:#d9b310; }
-.stk .pn.t5 { border-color:#5aa65a; } .stk .pn.t4 { border-color:#3f8cff; } .stk .pn.t3 { border-color:#8a93ad; }
+.stk .pn.t5 { border-color:#5aa65a; }
 .stk .pn.t1 { border-style:dashed; }
 .stk .ptier { display:inline-block; min-width:2.2em; padding:0 6px; border-radius:6px; font-size:12px; font-weight:700;
   background:#a7a29a; color:#fff; }
 .stk .ptier.t10 { background:linear-gradient(90deg,#7b2ff7,#c13cf0,#f7b500); } .stk .ptier.t9, .stk .ptier.t8 { background:#e0457b; }
 .stk .ptier.t7 { background:#f08c2e; } .stk .ptier.t6 { background:#d9b310; color:#222; } .stk .ptier.t5 { background:#5aa65a; }
-.stk .ptier.t4 { background:#3f8cff; } .stk .ptier.t3 { background:#8a93ad; } .stk .ptier.t1 { background:none; color:inherit; font-weight:400; }
+.stk .ptier.t1 { background:none; color:inherit; font-weight:400; }
 
 .tourney .twrap { overflow-x:auto; } .tourney table.tt { border-collapse:collapse; width:100%; min-width:0; font-size:13px; margin-top:6px; }
 .tourney .tt th, .tourney .tt td { border-bottom:1px solid var(--line); padding:4px 8px; text-align:left; white-space:nowrap; }
@@ -228,11 +228,12 @@ body { max-width:1320px; margin:0 auto; font-family:"IBM Plex Sans KR","Pretenda
 .chip[data-t="인권"], .chip[data-t="SS"] { box-shadow:inset 0 0 0 2px #e0457b; }
 .chip[data-t="S"] { box-shadow:inset 0 0 0 2px #f08c2e; }
 .chip[data-t="A"] { box-shadow:inset 0 0 0 2px #d9b310; }
-/* B 아래도 (the user, 2026-11-29: B 티어로 거르니 「왜 색 안나옴?」) — thinner. */
+/* B too (the user, 2026-11-29: B 티어로 거르니 「왜 색 안나옴?」) — thinner.
+   C·D·E only once a tier is picked, and grey like their tier buttons (the
+   user: 「B이상 티어만 필터 걸기전에 띄워」, 「c티어는 겉이 파란색인데 티어등급색엔 회색」). */
 .chip[data-t="B"] { box-shadow:inset 0 0 0 1.5px #5aa65a; }
-.chip[data-t="C"] { box-shadow:inset 0 0 0 1.5px #3f8cff; }
-.chip[data-t="D"] { box-shadow:inset 0 0 0 1.5px #8a93ad; }
-.chip[data-t="E"] { box-shadow:inset 0 0 0 1.5px color-mix(in srgb, var(--dim) 70%, transparent); }
+body:has(#tiers.picked) .chip:is([data-t="C"], [data-t="D"], [data-t="E"]) {
+  box-shadow:inset 0 0 0 1.5px color-mix(in srgb, var(--dim) 75%, transparent); }
 .chip.chip[data-t="GOD"] { border:2px solid transparent !important;
   background:linear-gradient(var(--chipbg), var(--chipbg)) padding-box, linear-gradient(90deg,#7b2ff7,#c13cf0,#f7b500) border-box !important; }
 /* 크라운 gold, RGB 뮤 a rainbow frame (the user, 2026-11-29: 「크라운 rgb도
@@ -381,7 +382,7 @@ td.name { font-size:14.5px; } #t tbody td:nth-child(2):not(.status) { white-spac
 #t td.mono::before { content:"친구 ID "; font-family:"IBM Plex Sans KR",system-ui,sans-serif; letter-spacing:0; }
 </style>
 <header class="top"><div><h1>계정 대장</h1>
-<div class="meta">2026-11-29 21:43 기준 <details class="howto"><summary>ⓘ 보는 법</summary><div>카드를 누르거나 마우스를 올리면 무슨 팩인지 · 이름을 누르면 그 계정 카드 전부</div></details></div></div>
+<div class="meta">2026-11-29 21:45 기준 <details class="howto"><summary>ⓘ 보는 법</summary><div>카드를 누르거나 마우스를 올리면 무슨 팩인지 · 이름을 누르면 그 계정 카드 전부</div></details></div></div>
 <nav class="links"><a class="tierlink" href="https://pokepocket.github.io/Pocket/tiers/" target="_blank" rel="noopener">트레티어표 보기 →</a> <a class="tierlink" href="https://pokepocket.github.io/Pocket/tourney/" target="_blank" rel="noopener">갤대회 포인트 →</a> <a class="tierlink" href="https://pokepocket.github.io/Pocket/stock/" target="_blank" rel="noopener">리세 재고 →</a></nav></header>
 <div class="kpis"><button class="kpi ok kbtn" data-act="trade"><span>트레이드 가능 계정</span><b>190<small>/ 391</small></b><i class="khint">눌러서 이 계정들만 보기</i></button><button class="kpi kbtn" data-act="atier"><span>트레 가능한 A 티어 이상 카드</span><b>141<small>장</small></b><i class="khint">눌러서 이 계정들만 보기</i></button></div>
 <div class="tabs"><button class="tab on" data-tab="acct">계정별</button><button class="tab" data-tab="card">카드별</button></div>
@@ -5455,7 +5456,7 @@ td.name { font-size:14.5px; } #t tbody td:nth-child(2):not(.status) { white-spac
 <tr data-group="🆕 깡계정" data-good="2" data-trade="0" data-r=" g10 g11 g4 g7 " data-t=" B " data-s="나옹×3|샤미드|최유 라프라스|후딘"><td class="name">R16.121</td><td class="status" data-v="15"><span class="st wait" title="">트레 15일 남음</span></td><td class="cards"><span class="chip s4" data-r="g4" data-t="B" title="트레 티어 B
 이브이 가든">님피아 ex <b>★★(무지개)</b></span><span class="chip s3" data-r="g7" data-t="B" title="트레 티어 B
 최강의 유전자 (리자몽)">민화 <b>★★(트레이너)</b></span><span class="chip s1" data-r="g11" data-t="B" title="트레 티어 B
-첫 파트너">파트너 나몰빼미 <b>★(스페셜)</b></span></td><td class="num dim" data-v="-1" title="아직 안 읽음 (13P 방문 때 읽음)">-</td><td class="mono">7266689371951175</td></tr>
+첫 파트너">파트너 나몰빼미 <b>★(스페셜)</b></span></td><td class="num" data-v="5920" title="빛의 모래 5,920">5,920</td><td class="mono">7266689371951175</td></tr>
 <tr data-group="🆕 깡계정" data-good="8" data-trade="1" data-r=" g10 g11 g7 g8 g9 " data-t=" B C D E 표밖 " data-s="가재장군|개굴반장|나로테|님피아|따라큐|리자드|비버니×2|이브이|이상해꽃×2|코스모움|펄기아|피카츄×2"><td class="name">6.23</td><td class="status" data-v="0"><span class="st ok" title="">트레 가능</span></td><td class="cards"><span class="chip s3" data-r="g8" data-t="D" title="트레 티어 D
 초극의 빛">리피아 ex <b>★★(특일)</b></span><span class="chip s3" data-r="g7" data-t="B" title="트레 티어 B
 시공의 격투 (펄기아) ×2">마스 <b>★★(트레이너)</b><em class="xn">×2</em></span><span class="chip s3" data-r="g8" data-t="E" title="트레 티어 E

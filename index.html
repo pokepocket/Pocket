@@ -228,6 +228,11 @@ body { max-width:1320px; margin:0 auto; font-family:"IBM Plex Sans KR","Pretenda
 .chip[data-t="인권"], .chip[data-t="SS"] { box-shadow:inset 0 0 0 2px #e0457b; }
 .chip[data-t="S"] { box-shadow:inset 0 0 0 2px #f08c2e; }
 .chip[data-t="A"] { box-shadow:inset 0 0 0 2px #d9b310; }
+/* B 아래도 (the user, 2026-11-29: B 티어로 거르니 「왜 색 안나옴?」) — thinner. */
+.chip[data-t="B"] { box-shadow:inset 0 0 0 1.5px #5aa65a; }
+.chip[data-t="C"] { box-shadow:inset 0 0 0 1.5px #3f8cff; }
+.chip[data-t="D"] { box-shadow:inset 0 0 0 1.5px #8a93ad; }
+.chip[data-t="E"] { box-shadow:inset 0 0 0 1.5px color-mix(in srgb, var(--dim) 70%, transparent); }
 .chip.chip[data-t="GOD"] { border:2px solid transparent !important;
   background:linear-gradient(var(--chipbg), var(--chipbg)) padding-box, linear-gradient(90deg,#7b2ff7,#c13cf0,#f7b500) border-box !important; }
 /* 크라운 gold, RGB 뮤 a rainbow frame (the user, 2026-11-29: 「크라운 rgb도
@@ -376,7 +381,7 @@ td.name { font-size:14.5px; } #t tbody td:nth-child(2):not(.status) { white-spac
 #t td.mono::before { content:"친구 ID "; font-family:"IBM Plex Sans KR",system-ui,sans-serif; letter-spacing:0; }
 </style>
 <header class="top"><div><h1>계정 대장</h1>
-<div class="meta">2026-11-29 21:40 기준 <details class="howto"><summary>ⓘ 보는 법</summary><div>카드를 누르거나 마우스를 올리면 무슨 팩인지 · 이름을 누르면 그 계정 카드 전부</div></details></div></div>
+<div class="meta">2026-11-29 21:41 기준 <details class="howto"><summary>ⓘ 보는 법</summary><div>카드를 누르거나 마우스를 올리면 무슨 팩인지 · 이름을 누르면 그 계정 카드 전부</div></details></div></div>
 <nav class="links"><a class="tierlink" href="https://pokepocket.github.io/Pocket/tiers/" target="_blank" rel="noopener">트레티어표 보기 →</a> <a class="tierlink" href="https://pokepocket.github.io/Pocket/tourney/" target="_blank" rel="noopener">갤대회 포인트 →</a> <a class="tierlink" href="https://pokepocket.github.io/Pocket/stock/" target="_blank" rel="noopener">리세 재고 →</a></nav></header>
 <div class="kpis"><button class="kpi ok kbtn" data-act="trade"><span>트레이드 가능 계정</span><b>190<small>/ 391</small></b><i class="khint">눌러서 이 계정들만 보기</i></button><button class="kpi kbtn" data-act="atier"><span>트레 가능한 A 티어 이상 카드</span><b>141<small>장</small></b><i class="khint">눌러서 이 계정들만 보기</i></button></div>
 <div class="tabs"><button class="tab on" data-tab="acct">계정별</button><button class="tab" data-tab="card">카드별</button></div>

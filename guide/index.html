@@ -82,11 +82,11 @@ footer { color: var(--dim); font-size: 13px; text-align:center; margin-top: 26px
 </head>
 <body>
 <main>
-<h1>포켓 리세·부계관리 사용법 <span class="ver">v1.9</span></h1>
+<h1>포켓 리세·부계관리 사용법 <span class="ver">v1.9.1</span></h1>
 <p class="lead">MuMu에 부계정들을 하나씩 돌려가며 무료팩, 스페셜팩, 미션 보상, 선물함을 알아서 챙겨 주고,
 계정마다 뭐가 나왔는지 <b>계정대장</b> 한 장으로 보여 주는 매크로예요. 돌릴 부계가 없을 땐 <b>리세</b>로 새 계정을 뽑아요. 천천히 따라 하면 돼요.</p>
 
-<a class="dl" href="https://github.com/pokepocket/Pocket/releases/latest/download/reroll-bugye.zip">⬇ 리세부계관리.zip 받기 <small>(v1.9 · 58MB · Windows · MuMu 12)</small></a>
+<a class="dl" href="https://github.com/pokepocket/Pocket/releases/latest/download/reroll-bugye.zip">⬇ 리세부계관리.zip 받기 <small>(v1.9.1 · 58MB · Windows · MuMu 12)</small></a>
 <p class="dlnote">받아서 압축 풀고 아래 순서대로 하면 돼요.</p>
 <nav><b>목차</b>
 <ol>
@@ -116,10 +116,12 @@ footer { color: var(--dim); font-size: 13px; text-align:center; margin-top: 26px
 
 
 
+
 <section id="patch">
 <h2 class="ph">패치노트</h2>
 <p class="lead2">업데이트할 때마다 여기 적어요. 새 버전은 zip을 다시 받아서 <code>PocketMacro.exe</code>만 바꾸면 돼요 (설정, 계정, 기록은 그대로).</p>
-<details open><summary><b>v1.9</b> <span class="pdate">2026-11-30</span> · 최신</summary><ul><li>계정대장에 카드가 안 뜨던 문제를 고쳤어요. 계정 파일 이름을 직접 붙였거나(예: 3_개쿡이) 인스턴스 이름에 띄어쓰기가 있으면 대장이 그 계정 카드를 못 읽었어요.</li><li>카드 직접 추가: 부계관리 창에서 계정을 우클릭 → 「카드 직접 추가…」로 다른 데서 뽑아 온 카드를 대장에 넣을 수 있어요. 이름 치면 목록이 줄어들고, 등급·장수 골라서 추가. 잘못 넣으면 「직접 추가 취소」.</li><li>대장 이름 바꾸기: 부계관리 창에서 계정 우클릭 → 「대장 이름 바꾸기…」. 바꾼 이름은 대장과 부계관리 창에 그대로 남아요.</li><li>디스코드 알림 정리: 첫 줄은 굵은 카드 이름(A티어 이상이면 티어 표시), 둘째 줄은 게임 닉 · 시각. 카드 번호와 계정 파일 경로는 뺐고, 카드 이름은 대장처럼 (구)/(신)·팩 이름이 붙어요.</li></ul></details>
+<details open><summary><b>v1.9.1</b> <span class="pdate">2026-11-30</span> · 최신</summary><ul><li>리세(표에서 인스턴스 골라 목표 넣고 시작)가 새 계정 만들 때 국가/지역 선택 화면에서 멈추던 문제를 고쳤어요. 「대한민국」이 안 읽히면 멈추던 것을, 경고만 남기고 그대로 진행하게 바꿨어요 (그 화면은 logs 폴더에 region_not_korea.png로 저장).</li><li>계정대장 맨 위에 소비량 박스: 나눔·트레이드로 빠진 카드를 오늘·7일·30일로 보여줘요 (부계관리 창 「나눔함」으로 뺀 것부터 날짜가 남아요).</li></ul></details>
+<details><summary><b>v1.9</b> <span class="pdate">2026-11-30</span></summary><ul><li>계정대장에 카드가 안 뜨던 문제를 고쳤어요. 계정 파일 이름을 직접 붙였거나(예: 3_개쿡이) 인스턴스 이름에 띄어쓰기가 있으면 대장이 그 계정 카드를 못 읽었어요.</li><li>카드 직접 추가: 부계관리 창에서 계정을 우클릭 → 「카드 직접 추가…」로 다른 데서 뽑아 온 카드를 대장에 넣을 수 있어요. 이름 치면 목록이 줄어들고, 등급·장수 골라서 추가. 잘못 넣으면 「직접 추가 취소」.</li><li>대장 이름 바꾸기: 부계관리 창에서 계정 우클릭 → 「대장 이름 바꾸기…」. 바꾼 이름은 대장과 부계관리 창에 그대로 남아요.</li><li>디스코드 알림 정리: 첫 줄은 굵은 카드 이름(A티어 이상이면 티어 표시), 둘째 줄은 게임 닉 · 시각. 카드 번호와 계정 파일 경로는 뺐고, 카드 이름은 대장처럼 (구)/(신)·팩 이름이 붙어요.</li></ul></details>
 <details><summary><b>v1.8</b> <span class="pdate">2026-11-30</span></summary><ul><li>목표 입력 창(표에서 계정 더블클릭)에 「목표 중 하나만 떠도 저장」 체크를 넣었어요. 켜면 목록에 카드를 여러 장 넣어도 그중 하나만 뜨면 계정을 남겨요. 끄면 전처럼 전부 떠야 남겨요.</li><li>계정대장 화면 정리: 위 숫자 카드, 누르면 걸러지는 필터 버튼, 티어 색 테두리, 한 계정에 같은 카드 2장 이상이면 ×N 배지.</li></ul></details>
 <details><summary><b>v1.7</b> <span class="pdate">2026-11-28</span></summary><ul><li>대회상품용 리세(재고 목표·재고 보충 대기열·티어표 카드 보관)를 뺐어요. 리세 목표 설정 창은 「목표 카드」 하나만 남고, 계정대장의 「📦 리세 재고」 칸도 없어졌어요.</li><li>덤 카드는 그 카드를 가진 계정이 10개가 되면 더 보관하지 않아요.</li></ul></details>
 <details><summary><b>v1.6</b> <span class="pdate">2026-11-28</span></summary><ul><li>겟 챌린지는 계정마다 하루 두 번 확인해요. (v1.5의 하루 한 번에서 바꿈. macro_config.json에 &quot;wp_per_day&quot;: 1 을 넣으면 한 번만)</li></ul></details>

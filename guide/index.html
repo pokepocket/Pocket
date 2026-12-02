@@ -82,11 +82,11 @@ footer { color: var(--dim); font-size: 13px; text-align:center; margin-top: 26px
 </head>
 <body>
 <main>
-<h1>포켓 리세·부계관리 사용법 <span class="ver">v1.9.5</span></h1>
+<h1>포켓 리세·부계관리 사용법 <span class="ver">v1.9.6</span></h1>
 <p class="lead">MuMu에 부계정들을 하나씩 돌려가며 무료팩, 스페셜팩, 미션 보상, 선물함을 알아서 챙겨 주고,
 계정마다 뭐가 나왔는지 <b>계정대장</b> 한 장으로 보여 주는 매크로예요. 돌릴 부계가 없을 땐 <b>리세</b>로 새 계정을 뽑아요. 천천히 따라 하면 돼요.</p>
 
-<a class="dl" href="https://github.com/pokepocket/Pocket/releases/latest/download/reroll-bugye.zip">⬇ 리세부계관리.zip 받기 <small>(v1.9.5 · 58MB · Windows · MuMu 12)</small></a>
+<a class="dl" href="https://github.com/pokepocket/Pocket/releases/latest/download/reroll-bugye.zip">⬇ 리세부계관리.zip 받기 <small>(v1.9.6 · 58MB · Windows · MuMu 12)</small></a>
 <p class="dlnote">받아서 압축 풀고 아래 순서대로 하면 돼요.</p>
 <nav><b>목차</b>
 <ol>
@@ -121,10 +121,12 @@ footer { color: var(--dim); font-size: 13px; text-align:center; margin-top: 26px
 
 
 
+
 <section id="patch">
 <h2 class="ph">패치노트</h2>
 <p class="lead2">업데이트할 때마다 여기 적어요. 새 버전은 zip을 다시 받아서 <code>PocketMacro.exe</code>만 바꾸면 돼요 (설정, 계정, 기록은 그대로).</p>
-<details open><summary><b>v1.9.5</b> <span class="pdate">2026-12-02</span> · 최신</summary><ul><li>광산(스텝 업)·첫 배틀에서 「덱으로 되돌릴 카드를 선택해 주십시오」 같은 고르기 창이 뜨면 25분 동안 멈춰 있던 문제를 고쳤어요. 이 창에서 Auto가 꺼져 있으면 먼저 Auto를 켜서 게임이 알아서 고르게 해요.</li><li>Auto를 켜도 창이 남으면 직접 골라요: 덱으로 되돌릴 카드는 손패 2장을 넣고 OK.</li></ul></details>
+<details open><summary><b>v1.9.6</b> <span class="pdate">2026-12-02</span> · 최신</summary><ul><li>광산·배틀 미션·첫 스텝 업 배틀에서 Auto가 꺼져 있으면 무엇보다 먼저 Auto를 켜요. 카드 효과 창이나 이어서 하는 배틀에서 Auto가 꺼진 채로 멈춰 있던 경우가 풀려요.</li></ul></details>
+<details><summary><b>v1.9.5</b> <span class="pdate">2026-12-02</span></summary><ul><li>광산(스텝 업)·첫 배틀에서 「덱으로 되돌릴 카드를 선택해 주십시오」 같은 고르기 창이 뜨면 25분 동안 멈춰 있던 문제를 고쳤어요. 이 창에서 Auto가 꺼져 있으면 먼저 Auto를 켜서 게임이 알아서 고르게 해요.</li><li>Auto를 켜도 창이 남으면 직접 골라요: 덱으로 되돌릴 카드는 손패 2장을 넣고 OK.</li></ul></details>
 <details><summary><b>v1.9.4</b> <span class="pdate">2026-12-02</span></summary><ul><li>「리세만」 모드인데 시작하면 리세로 건진 계정을 넣고 부계관리부터 하던 문제를 고쳤어요. 이제 리세만에서는 부계관리 계정을 아예 열지 않아요 (이미 그렇게 꼬인 설정도 그대로 고쳐져요).</li><li>여러 VM이 리세 목표 파일을 동시에 고칠 때 목표·대기열이 꼬이거나 빈 목표로 읽히던 위험을 막았어요.</li><li>부계관리 계정이 「닌텐도 어카운트 재인가/재확인」 화면에 막히면 3분씩 헤매지 않고 바로 넘어가요 (12시간 뒤 다시 시도). 이 계정은 직접 로그인해 주셔야 해요.</li><li>쉬는 시간 광산이 배틀 멈춤으로 끝나면 VM을 끄지 않고 남은 시간에 리세를 돌려요 (리세 + 부계관리 모드).</li><li>보여주기용 계정대장에서 ☆☆☆(이머시브)는 트레가 안 돼서 아예 뺐어요.</li></ul></details>
 <details><summary><b>v1.9.3</b> <span class="pdate">2026-12-01</span></summary><ul><li>리세 목표에 「그런 계정 N개 모이면 멈춤」을 넣었어요. 목표 설정 창에서 「한 계정에 N장」 옆 칸에 숫자를 넣고 카드를 넣으면, 그 카드를 가진 계정이 그만큼 모일 때까지 계속 리세해요 (0이면 지금처럼 1개 모이면 멈춤). 리세 창 목표 줄에 「(2/5계정)」처럼 진행이 보여요.</li><li>게임 새 안내 「나만의 컬렉션 파일을 만들어 봅시다」(아래쪽 카드 탭에 하늘색 표시)에서 리세가 멈추던 문제를 고쳤어요. 미션 버튼에 같은 표시가 뜰 때도 눌러서 넘겨요.</li></ul></details>
 <details><summary><b>v1.9.2</b> <span class="pdate">2026-12-01</span></summary><ul><li>리세 목표를 VM(인스턴스)마다 따로 정할 수 있어요. 리세 창 「목표 설정」 맨 위 「목표 적용」에서 「N번 VM만」을 고르고 카드를 넣어 저장하면, 그 VM은 그 카드만 노리고 그 카드의 팩을 까요.</li><li>전용 목표가 없는 VM은 지금처럼 「전체 VM (공용 목표)」를 따라요. 전용 목록을 비워서 저장하면 다시 공용 목표로 돌아가요. 리세 창 위쪽 목표 줄에 「VM 전용: 5번 ○○ / 6번 ○○」로 같이 보여요.</li></ul></details>

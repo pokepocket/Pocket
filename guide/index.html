@@ -86,6 +86,19 @@ footer { color: var(--dim); font-size: 13px; text-align:center; margin-top: 26px
 .shots figure.wide { flex-basis:100%; max-width:560px; }
 .shots figure:not(.wide) { max-width:300px; }
 .shots figcaption { color:var(--dim); font-size:14px; margin-top:4px; }
+/*tbl2*/ th, td { word-break: keep-all; overflow-wrap: anywhere; }
+.tw td:first-child, .tw th:first-child { white-space: nowrap; }
+@media (max-width: 640px) {
+  .tw { overflow-x: visible; }
+  .tw table, .tw tbody, .tw tr, .tw td { display: block; width: auto; }
+  .tw thead, .tw tr:has(th) { display: none; }
+  .tw tr { border-bottom: 1px solid var(--line); padding: 10px 0; }
+  .tw td { border: 0; padding: 2px 0; white-space: normal; }
+  .tw td:first-child { font-weight: 600; }
+  .tw tr:has(td + td + td) > td:first-child { display: inline-block; color: var(--dim); font-weight: 500; margin-right: 6px; }
+  .tw tr:has(td + td + td) > td:nth-child(2) { display: inline-block; font-weight: 600; }
+  .tw td:last-child { color: var(--fg); margin-top: 2px; }
+}
 .dl { display:block; text-align:center; background:var(--accent); color:#fff; text-decoration:none; font-weight:700; font-size:18px; padding:14px 16px; border-radius:14px; margin: 4px 0 6px; }
 .dl small { font-weight:400; opacity:.85; font-size:13px; }
 .dlnote { color:var(--dim); font-size:14px; text-align:center; margin:0 0 22px; }

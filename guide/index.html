@@ -98,6 +98,10 @@ footer { color: var(--dim); font-size: 13px; text-align:center; margin-top: 26px
   .tw tr:has(td + td + td) > td:first-child { display: inline-block; color: var(--dim); font-weight: 500; margin-right: 6px; }
   .tw tr:has(td + td + td) > td:nth-child(2) { display: inline-block; font-weight: 600; }
   .tw td:last-child { color: var(--fg); margin-top: 2px; }
+  .side { grid-template-columns: 1fr; min-width: 0; }
+  #patch .ptab tr { display: grid; grid-template-columns: auto 1fr; column-gap: 8px; border-bottom: 1px solid var(--line); padding: 6px 0; }
+  #patch .ptab td { border: 0; padding: 0; }
+  #patch .ptab td:last-child { grid-column: 1 / -1; }
 }
 .dl { display:block; text-align:center; background:var(--accent); color:#fff; text-decoration:none; font-weight:700; font-size:18px; padding:14px 16px; border-radius:14px; margin: 4px 0 6px; }
 .dl small { font-weight:400; opacity:.85; font-size:13px; }

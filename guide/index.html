@@ -88,6 +88,7 @@ footer { color: var(--dim); font-size: 13px; text-align:center; margin-top: 26px
 .shots figcaption { color:var(--dim); font-size:14px; margin-top:4px; }
 /*tbl2*/ th, td { word-break: keep-all; overflow-wrap: anywhere; }
 .tw td:first-child, .tw th:first-child { white-space: nowrap; }
+.tw tr:has(td + td + td) > td:nth-child(2), .tw tr:has(th + th + th) > th:nth-child(2) { white-space: nowrap; }
 @media (max-width: 640px) {
   .tw { overflow-x: visible; }
   .tw table, .tw tbody, .tw tr, .tw td { display: block; width: auto; }
